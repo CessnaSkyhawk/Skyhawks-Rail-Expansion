@@ -1,4 +1,4 @@
-# Skyhawks-Rail-Expansion
+# Skyhawks Rail Expansion
 This mod is an expanded  version of my Multilevel Rail mod that tries to give a bit more variety  to commuter rail through higher-speed and higher-capacity options while still keeping a stockalike nature.
 
 With this mod, the two vanilla "Electric Commuter Rail" and "Diesel Commuter Rail" are replaced by seperate track types and train types.
