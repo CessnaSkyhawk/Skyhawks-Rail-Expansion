@@ -1,0 +1,12 @@
+{
+    "id": "com.CessnaSkyhawk.SkyhawksRailExpansion",
+    "name": "Skyhawk's Rail Expansion",
+    "description": "Simple rail expansion that provides higher-speed and higher-capacity heavy rail",
+    "version": "1.0.0",
+    "author": {
+        "name": "CessnaSkyhawk"
+    },
+    "dependencies": {
+        "subway-builder": ">=1.8"
+    }
+}
